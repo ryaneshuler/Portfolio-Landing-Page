@@ -1,8 +1,22 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+  border: solid 15px rgb(76, 190, 76);
+}
+
 .nav-bar {
   background-color: rgb(76, 190, 76);
   padding-top: 15px;
   padding-bottom: 30px;
   font-size: 1.2em;
+}
+
+.nav-bar-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 60px;
 }
 
 ul {
@@ -15,18 +29,6 @@ ul {
   margin-bottom: 0;
 }
 
-footer ul {
-  justify-content: center;
-  margin-left: 0;
-  margin-right: 0;
-  margin-top: 30px;
-}
-
-h1, p {
-  flex-wrap: wrap;
-  margin: 0;
-}
-
 a {
   text-decoration: none;
   color: white;
@@ -34,26 +36,27 @@ a {
   padding: 0;
 }
 
+a:hover {
+  color: yellow;
+}
+
+h1, p {
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.name-tag {
+  margin-top: 0;
+  font-size: 5em;
+}
+
 .description {
   margin-top: 40px;
   font-weight: bold;
-  width: 750px;
+  font-size: 1.2em;
+  width: 850px;
   margin-left: auto;
   margin-right: auto;
-}
-
-.nav-bar-content {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  gap: 60px;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  padding: 0;
-  margin: 0;
-  border: solid 15px rgb(76, 190, 76);
 }
 
 .hero {
@@ -75,17 +78,17 @@ body {
   border-radius: 1000px;
 }
 
-.name-tag {
-  margin-top: 0;
-  font-size: 5em;
-}
-
 .projects {
   background-color: rgb(241, 238, 238);
   width: 100%;
-  padding-top: 25px;
+  padding-top: 50px;
   padding-bottom: 25px;
   flex-grow: 1;
+  text-align: center;
+}
+
+.my-projects {
+  font-size: 3em;
 }
 
 .card-container {
@@ -103,6 +106,7 @@ body {
   width: 500px;
   box-shadow: 2px 2px 5px 1px rgba(0, 0, 0, 0.2);
   background-color: white;
+  text-align: left;
 }
 
 .img-1 {
@@ -114,6 +118,22 @@ body {
   height: 281.25px;
   width: 100%;
   width: 500px;
+}
+
+.film-text-content {
+  padding: 20px;
+}
+
+.film-title {
+  font-weight: bold;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: rgb(76, 190, 76);
+  padding-top: 30px;
+  padding-bottom: 15px;
 }
 
 .social-media {
@@ -128,18 +148,9 @@ body {
   width: 50px;
 }
 
-footer {
-  background-color: rgb(76, 190, 76);
-  padding-top: 30px;
-  padding-bottom: 15px;
-}
-
-.film-text-content {
-  padding: 20px;
-}
-
-.film-title {
-  font-weight: bold;
-  font-size: 1.5em;
-  margin-bottom: 10px;
+footer ul {
+  justify-content: center;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 30px;
 }
